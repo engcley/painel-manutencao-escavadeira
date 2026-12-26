@@ -191,7 +191,7 @@ var n1=function(x){return String(x).replace('.',',')};
 function cd(i,r,v,s,vm){return '<div class="a cd" style="left:'+(12+i*245.5)+'px;top:30px;width:234px;height:53px"><div class="r">'+r+'</div><span class="v'+(vm?' vm':'')+'">'+v+'</span> <span class="s">'+s+'</span></div>'}
 function monta(){
  $('mt').innerHTML='<div class="a h" style="left:12px;top:7px;font-size:14px">'+D.tipo+' '+D.maq+': 6 peças em 3D, risco, classe ABC e estoque</div>'+
- '<div class="a r" style="right:12px;top:9px">Dados inventados, posição de '+D.pos+'</div>'+
+ '<div class="a r" style="right:12px;top:9px">Dados simulados, posição de '+D.pos+'</div>'+
  cd(0,'Disponibilidade da máquina',n1(D.disp)+'%','')+cd(1,'Tempo entre falhas da bomba (MTBF)',D.mtbf+' h',D.falhas+' falhas em '+D.meses+' meses')+
  cd(2,'Tempo de reparo da bomba (MTTR)',D.mttr+' h','com a peça '+D.mttrCom+' h, sem '+D.mttrSem+' h')+
  cd(3,'Bomba na hora pelo estoque (fill rate)',D.fill+'%',D.nCom+' de '+D.falhas+', meta 90%',D.fill<90)+
@@ -200,7 +200,7 @@ function monta(){
  '<div class="a q" style="left:12px;top:120px;width:692px;height:334px"><div class="a" style="left:8px;top:3px;display:flex;gap:6px;align-items:center"><button data-n="0">1. Máquina</button><button data-n="1">2. Motor</button><button data-n="2">3. Peça</button></div>'+
  '<div class="a r" style="right:10px;top:7px" id="dica"></div><canvas class="a" id="cv"></canvas><svg class="a" id="sv" width="690" height="280"></svg><div class="a cp" id="cp"></div></div>'+
  '<div class="a q" style="left:712px;top:120px;width:516px;height:124px" id="qa"></div><div class="a q" style="left:712px;top:250px;width:516px;height:78px" id="qb"></div><div class="a q" style="left:712px;top:334px;width:516px;height:120px" id="qc"></div>'+
- '<div class="a r" style="left:12px;top:458px">Dados inventados, máquina genérica, CRM simulado. Cor da peça: <b class="vm">vermelho</b> comprar agora, <b style="color:#b45f06">laranja</b> fazer pedido, <b style="color:#2e7d5b">verde</b> OK. Só a bomba tem sensor e ordens de serviço: risco e indicadores do topo são dela.</div>';
+ '<div class="a r" style="left:12px;top:458px">Dados simulados, máquina genérica, CRM simulado. Cor da peça: <b class="vm">vermelho</b> comprar agora, <b style="color:#b45f06">laranja</b> fazer pedido, <b style="color:#2e7d5b">verde</b> OK. Só a bomba tem sensor e ordens de serviço: risco e indicadores do topo são dela.</div>';
  dados();}
 function dados(){chips();var sd=sim?1:D.saldo,falta=D.risco=='Alto'&&sd<1,alto=D.risco=='Alto';
  $('al').style.background=falta?'#c62828':alto?'#2e7d5b':'#5b6875';
